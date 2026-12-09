@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="80" viewBox="0 0 600 80">
+  <defs>
+    <style>
+      .vine { fill: none; stroke: #3fb950; stroke-width: 3; stroke-linecap: round;
+              stroke-dasharray: 700; stroke-dashoffset: 700; animation: draw 2.5s ease-out forwards; }
+      .right { animation-delay: 0s; }
+      .leaf { fill: #3fb950; opacity: 0; animation: pop .6s ease-out forwards; }
+      .l1 { animation-delay: 1.2s; } .l2 { animation-delay: 1.5s; } .l3 { animation-delay: 1.8s; } .l4 { animation-delay: 2.1s; }
+      .sprout { transform-origin: 300px 62px; transform: scale(0); animation: grow 1s 2.2s ease-out forwards; }
+      .sway { transform-origin: 300px 62px; animation: sway 4s 3.2s ease-in-out infinite; }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+      @keyframes pop { to { opacity: 1; } }
+      @keyframes grow { to { transform: scale(1); } }
+      @keyframes sway { 0%,100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+    </style>
+  </defs>
+
+  <!-- left vine (drawn from the center outwards) -->
+  <path class="vine" d="M290 62 C260 62 250 40 225 50 C200 60 215 78 195 70 C175 62 170 45 150 55 C130 65 140 80 115 70 C90 60 85 45 65 55 C45 65 50 75 30 66 C18 60 15 52 22 46"/>
+  <!-- right vine -->
+  <path class="vine right" d="M310 62 C340 62 350 40 375 50 C400 60 385 78 405 70 C425 62 430 45 450 55 C470 65 460 80 485 70 C510 60 515 45 535 55 C555 65 550 75 570 66 C582 60 585 52 578 46"/>
+
+  <!-- small leaves along the vines -->
+  <ellipse class="leaf l1" cx="232" cy="44" rx="7" ry="3.5" transform="rotate(-30 232 44)"/>
+  <ellipse class="leaf l2" cx="158" cy="50" rx="7" ry="3.5" transform="rotate(-25 158 50)"/>
+  <ellipse class="leaf l3" cx="80" cy="50" rx="7" ry="3.5" transform="rotate(-30 80 50)"/>
+  <ellipse class="leaf l1" cx="368" cy="44" rx="7" ry="3.5" transform="rotate(30 368 44)"/>
+  <ellipse class="leaf l2" cx="442" cy="50" rx="7" ry="3.5" transform="rotate(25 442 50)"/>
+  <ellipse class="leaf l3" cx="520" cy="50" rx="7" ry="3.5" transform="rotate(30 520 50)"/>
+
+  <!-- sprout in the middle -->
+  <g class="sprout">
+    <g class="sway">
+      <path d="M300 64 L300 30" stroke="#3fb950" stroke-width="4" stroke-linecap="round"/>
+      <path d="M300 40 C285 40 272 30 270 14 C288 14 300 24 300 40 Z" fill="#56d364"/>
+      <path d="M300 34 C315 34 330 22 332 6 C312 6 300 18 300 34 Z" fill="#3fb950"/>
+      <path d="M288 64 L312 64 L308 74 L292 74 Z" fill="#a0673a"/>
+    </g>
+  </g>
+</svg>
