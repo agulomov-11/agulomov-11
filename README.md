@@ -51,8 +51,8 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=agulomov-11&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=agulomov-11&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Top languages" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=agulomov-11&theme=tokyonight" alt="GitHub stats" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=agulomov-11&theme=tokyonight" alt="Top languages" />
 
 <img width="80%" src="https://streak-stats.demolab.com?user=agulomov-11&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak" />
 
